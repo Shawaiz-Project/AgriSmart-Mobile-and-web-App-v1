@@ -1,4 +1,6 @@
-AgriSmart Full-Stack Platform
+# AgriSmart Full-Stack Platform
+
+[mobile](mobile) · [backend](backend)
 
 AgriSmart is a production-oriented agricultural platform for farmers, buyers, sellers, and administrators. It combines a native Expo mobile application with a secure Express and PostgreSQL API to support farm management, crop monitoring, AI-assisted disease scanning, AMIS market intelligence, marketplace ordering, subscriptions, notifications, and administrative operations.
 
